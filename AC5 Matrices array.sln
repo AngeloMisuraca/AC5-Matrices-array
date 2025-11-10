@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AC5 Matrices array", "AC5 Matrices array.csproj", "{AA712576-C1A1-07EE-F973-5651DA786DB6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA712576-C1A1-07EE-F973-5651DA786DB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA712576-C1A1-07EE-F973-5651DA786DB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA712576-C1A1-07EE-F973-5651DA786DB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA712576-C1A1-07EE-F973-5651DA786DB6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3BBF479-400A-4BD5-B4AD-E32C505F6B0C}
+	EndGlobalSection
+EndGlobal

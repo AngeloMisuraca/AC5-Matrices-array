@@ -1,0 +1,14 @@
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\bin\Debug\net9.0\AC5 Matrices array.exe
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\bin\Debug\net9.0\AC5 Matrices array.deps.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\bin\Debug\net9.0\AC5 Matrices array.runtimeconfig.json
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\bin\Debug\net9.0\AC5 Matrices array.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\bin\Debug\net9.0\AC5 Matrices array.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.AssemblyInfo.cs
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\refint\AC5 Matrices array.dll
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.pdb
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\AC5 Matrices array.genruntimeconfig.cache
+C:\Users\angel\Desktop\PROYECTOS VSCODE\PROGRAMACION\AC5 Matrices array\obj\Debug\net9.0\ref\AC5 Matrices array.dll
